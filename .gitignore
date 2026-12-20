@@ -1,0 +1,8 @@
+build/
+build-pico2w/
+.vscode/
+*.uf2
+*.elf
+*.hex
+*.o
+*.exe
